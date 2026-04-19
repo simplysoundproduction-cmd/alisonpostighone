@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact (Legacy) — Alison Postighone Photography</title>
+  <meta name="description" content="Legacy contact page not linked from navigation. The current site is used as a CV/portfolio only." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .form-success {
+      display: none;
+      background: rgba(200, 169, 126, 0.1);
+      border: 1px solid var(--color-accent);
+      padding: 24px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .form-success p { color: var(--color-text); }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav scrolled" id="siteNav">
+    <a href="index.html" class="logo">Alison <span>Postighone</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>Contact</h1>
+    <p>Let's create something beautiful together</p>
+  </div>
+
+  <!-- Contact Section -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>
+            Whether you're ready to book or just have a few questions, I'd love to hear from you. I typically respond within one business day.
+          </p>
+
+          <div class="contact-detail">
+            <span class="icon">✉</span>
+            <div>
+              <strong>Email</strong><br />
+              <a href="mailto:hello@alisonpostighone.com" style="color:var(--color-muted);">hello@alisonpostighone.com</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">📞</span>
+            <div>
+              <strong>Phone / Text</strong><br />
+              <a href="tel:+10000000000" style="color:var(--color-muted);">Update with your number</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">📍</span>
+            <div>
+              <strong>Location</strong><br />
+              <span style="color:var(--color-muted);">Update with your city &amp; state<br />Available for travel</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="icon">🕐</span>
+            <div>
+              <strong>Response Time</strong><br />
+              <span style="color:var(--color-muted);">Within 1–2 business days</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 32px; display:flex; gap: 12px;">
+            <a href="#" class="btn" style="padding: 10px 20px; font-size:0.72rem;">Instagram</a>
+            <a href="#" class="btn" style="padding: 10px 20px; font-size:0.72rem;">Facebook</a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" required placeholder="Jane" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name *</label>
+                <input type="text" id="lname" name="lname" required placeholder="Smith" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+
+            <div class="form-group">
+              <label for="session">Session Type *</label>
+              <select id="session" name="session" required>
+                <option value="" disabled selected>Select a session type…</option>
+                <option value="wedding">Wedding</option>
+                <option value="portrait">Portrait</option>
+                <option value="family">Family</option>
+                <option value="commercial">Commercial / Brand</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" />
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of People</label>
+                <input type="number" id="guests" name="guests" min="1" placeholder="e.g. 4" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell me about your vision *</label>
+              <textarea id="message" name="message" required placeholder="Share any details about your session — location ideas, style, special moments you'd like captured…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-solid" style="width:100%; font-size:0.8rem; padding:16px;">Send Message</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <p>&#10003;&nbsp; Thank you! Your message has been sent. I'll be in touch soon.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-logo">Alison <span>Postighone</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram">&#x1F4F7;</a>
+      <a href="#" aria-label="Facebook">f</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Alison Postighone Photography. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Simple form validation + success message
+    // NOTE: To actually send emails, hook this up to Formspree, Netlify Forms, or similar.
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const required = this.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(field => {
+        if (!field.value.trim()) {
+          field.style.borderColor = '#c0392b';
+          valid = false;
+        } else {
+          field.style.borderColor = '';
+        }
+      });
+      if (valid) {
+        this.style.display = 'none';
+        document.getElementById('formSuccess').style.display = 'block';
+      }
+    });
+  </script>
+</body>
+</html>
